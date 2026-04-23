@@ -1,0 +1,8 @@
+## Error Type
+Console AxiosError
+
+## Error Message
+Network Error
+
+Next.js version: 16.2.4 (Turbopack)
+No such file: 'C:\Users\Isaac\Desktop\mimiScene\backend\templates\action_hero.mp4'

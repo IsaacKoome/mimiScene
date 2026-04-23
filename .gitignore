@@ -1,0 +1,23 @@
+# AI Project Folders (Exclude everywhere)
+**/uploads/
+**/processed/
+**/__pycache__/
+**/.ipynb_checkpoints/
+venv/
+backend/venv/
+
+# Large Files & Models
+*.mp4
+*.pth
+*.tar
+*.db
+*.ipynb
+
+# Node / Frontend
+node_modules/
+.next/
+.env*
+
+# OS Files
+.DS_Store
+Thumbs.db
